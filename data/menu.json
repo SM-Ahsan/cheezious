@@ -1,0 +1,1132 @@
+{
+ "checked": "2026-11-27",
+ "uan": "051-111-446-699",
+ "items": [
+  {
+   "name": "Chicken Tikka",
+   "cat": "pizza",
+   "group": "Somewhat Local",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "The desi favourite: tikka chicken and onion.",
+   "tags": []
+  },
+  {
+   "name": "Chicken Fajita",
+   "cat": "pizza",
+   "group": "Somewhat Local",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Fajita chicken with onion and bell peppers.",
+   "tags": []
+  },
+  {
+   "name": "Chicken Lover",
+   "cat": "pizza",
+   "group": "Somewhat Local",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Extra chicken and onion under mozzarella.",
+   "tags": []
+  },
+  {
+   "name": "Chicken Tandoori",
+   "cat": "pizza",
+   "group": "Somewhat Local",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Tandoori chicken with onion, olives and jalapeños.",
+   "tags": [
+    "spicy"
+   ]
+  },
+  {
+   "name": "Hot n Spicy",
+   "cat": "pizza",
+   "group": "Somewhat Local",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Spicy chicken, onion and jalapeños.",
+   "tags": [
+    "spicy"
+   ]
+  },
+  {
+   "name": "Vegetable Pizza",
+   "cat": "pizza",
+   "group": "Somewhat Local",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Mixed vegetables, pizza sauce and cheese.",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Euro",
+   "cat": "pizza",
+   "group": "Somewhat Sooper",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Smoked chicken, bell pepper, mushrooms and tomato.",
+   "tags": []
+  },
+  {
+   "name": "Chicken Supreme",
+   "cat": "pizza",
+   "group": "Somewhat Sooper",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Chicken with olives, mushrooms, pepper and onion.",
+   "tags": []
+  },
+  {
+   "name": "Black Pepper Tikka",
+   "cat": "pizza",
+   "group": "Somewhat Sooper",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Peppery chicken with onion and bell pepper.",
+   "tags": [
+    "spicy"
+   ]
+  },
+  {
+   "name": "Chicken Mushroom",
+   "cat": "pizza",
+   "group": "Somewhat Sooper",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Chicken chunks, plenty of mushrooms and onion.",
+   "tags": []
+  },
+  {
+   "name": "Sausage Pizza",
+   "cat": "pizza",
+   "group": "Somewhat Sooper",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Chicken sausage, pizza sauce and cheese. Mild.",
+   "tags": []
+  },
+  {
+   "name": "Cheese Lover Pizza",
+   "cat": "pizza",
+   "group": "Somewhat Sooper",
+   "prices": {
+    "Small": 660,
+    "Regular": 1290,
+    "Large": 1770,
+    "Party": 2860
+   },
+   "desc": "Pizza sauce and a cheese blend, nothing else.",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Behari Kabab",
+   "cat": "pizza",
+   "group": "Cheezy Treats",
+   "prices": {
+    "Regular": 1480,
+    "Large": 1960,
+    "Party": 3050
+   },
+   "desc": "Behari kabab chicken, jalapeños and ginger.",
+   "tags": [
+    "spicy"
+   ]
+  },
+  {
+   "name": "Chicken Extreme",
+   "cat": "pizza",
+   "group": "Cheezy Treats",
+   "prices": {
+    "Regular": 1480,
+    "Large": 1960,
+    "Party": 3050
+   },
+   "desc": "Three chicken flavours, vegetables and special sauce.",
+   "tags": []
+  },
+  {
+   "name": "Crown Crust",
+   "cat": "pizza",
+   "group": "Special Pizza",
+   "prices": {
+    "Regular": 1480,
+    "Large": 1960,
+    "Party": 3050
+   },
+   "desc": "The signature crown-shaped crust with loaded chicken topping.",
+   "tags": []
+  },
+  {
+   "name": "Stuff Crust Pizza",
+   "cat": "pizza",
+   "group": "Special Pizza",
+   "prices": {
+    "Regular": 1530,
+    "Large": 2340,
+    "Party": 3380
+   },
+   "desc": "Crust edge filled with cheese or kabab.",
+   "tags": []
+  },
+  {
+   "name": "Malai Tikka",
+   "cat": "pizza",
+   "group": "Special Pizza",
+   "prices": {
+    "Regular": 1530,
+    "Large": 2340
+   },
+   "desc": "Creamy malai tikka finished with white sauce.",
+   "tags": []
+  },
+  {
+   "name": "Beef Pepperoni Pan Crust",
+   "cat": "pizza",
+   "group": "Beef Pepperoni",
+   "prices": {
+    "Small": 650,
+    "Regular": 1480,
+    "Large": 1960,
+    "Party": 3050
+   },
+   "desc": "Beef pepperoni on a thick pan crust.",
+   "tags": []
+  },
+  {
+   "name": "Small Pizza Deal",
+   "cat": "deals",
+   "group": "Pizza Deals",
+   "prices": {
+    "Deal": 720
+   },
+   "desc": "1 small pizza (Somewhat Local or Sooper) + 1 regular drink.",
+   "tags": [],
+   "serves": 1,
+   "separate": 755
+  },
+  {
+   "name": "Regular Pizza Deal",
+   "cat": "deals",
+   "group": "Pizza Deals",
+   "prices": {
+    "Deal": 1390
+   },
+   "desc": "1 regular pizza (Local or Sooper) + 2 regular drinks.",
+   "tags": [],
+   "serves": 2,
+   "separate": 1480
+  },
+  {
+   "name": "Large Pizza Deal",
+   "cat": "deals",
+   "group": "Pizza Deals",
+   "prices": {
+    "Deal": 1900
+   },
+   "desc": "1 large pizza (Local or Sooper) + 1 litre drink.",
+   "tags": [],
+   "serves": 4,
+   "separate": 1945
+  },
+  {
+   "name": "Somewhat Amazing 1",
+   "cat": "deals",
+   "group": "Burger Deals",
+   "prices": {
+    "Deal": 1190
+   },
+   "desc": "2 Bazinga burgers + regular fries + 2 regular drinks.",
+   "tags": [],
+   "serves": 2,
+   "separate": 1480
+  },
+  {
+   "name": "Somewhat Amazing 2",
+   "cat": "deals",
+   "group": "Burger Deals",
+   "prices": {
+    "Deal": 1670
+   },
+   "desc": "2 Bazinga burgers + 2 pcs chicken + large fries + 2 regular drinks.",
+   "tags": [],
+   "serves": 2,
+   "separate": 2190
+  },
+  {
+   "name": "Somewhat Amazing 3",
+   "cat": "deals",
+   "group": "Burger Deals",
+   "prices": {
+    "Deal": 1800
+   },
+   "desc": "3 Bazinga burgers + large fries + 1 litre drink.",
+   "tags": [],
+   "serves": 3,
+   "separate": 2135
+  },
+  {
+   "name": "Somewhat Amazing 4",
+   "cat": "deals",
+   "group": "Burger Deals",
+   "prices": {
+    "Deal": 2050
+   },
+   "desc": "3 Bazinga burgers + 3 pcs chicken + 1 litre drink.",
+   "tags": [],
+   "serves": 4,
+   "separate": 2665
+  },
+  {
+   "name": "Cheezy Sticks",
+   "cat": "starters",
+   "group": "Starters",
+   "prices": {
+    "Price": 600
+   },
+   "desc": "Baked bread sticks filled with cheese.",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Oven Baked Wings",
+   "cat": "starters",
+   "group": "Starters",
+   "prices": {
+    "6 pcs": 580,
+    "12 pcs": 1100
+   },
+   "desc": "Oven-baked chicken wings with a dip.",
+   "tags": []
+  },
+  {
+   "name": "Flaming Wings",
+   "cat": "starters",
+   "group": "Starters",
+   "prices": {
+    "6 pcs": 620,
+    "12 pcs": 1190
+   },
+   "desc": "Baked wings tossed in peri peri sauce.",
+   "tags": [
+    "spicy"
+   ]
+  },
+  {
+   "name": "Calzone Chunks",
+   "cat": "starters",
+   "group": "Starters",
+   "prices": {
+    "Price": 1100
+   },
+   "desc": "4 filled dough pockets with fries and sauce.",
+   "tags": []
+  },
+  {
+   "name": "Arabic Rolls",
+   "cat": "starters",
+   "group": "Starters",
+   "prices": {
+    "Price": 660
+   },
+   "desc": "4 crisp rolls with a dipping sauce.",
+   "tags": []
+  },
+  {
+   "name": "Behari Rolls",
+   "cat": "starters",
+   "group": "Starters",
+   "prices": {
+    "Price": 660
+   },
+   "desc": "4 rolls with Behari-style filling and dip.",
+   "tags": [
+    "spicy"
+   ]
+  },
+  {
+   "name": "Reggy Burger",
+   "cat": "burgers",
+   "group": "Burgers",
+   "prices": {
+    "Burger only": 380,
+    "With fries & drink": 670
+   },
+   "desc": "Fried chicken patty, lettuce and sauce.",
+   "tags": []
+  },
+  {
+   "name": "Bazinga Burger",
+   "cat": "burgers",
+   "group": "Burgers",
+   "prices": {
+    "Burger only": 540,
+    "With fries & drink": 830
+   },
+   "desc": "Crispy boneless thigh fillet with mayo.",
+   "tags": []
+  },
+  {
+   "name": "Bazooka",
+   "cat": "burgers",
+   "group": "Burgers",
+   "prices": {
+    "Wrap only": 600,
+    "With fries & drink": 890
+   },
+   "desc": "Tortilla wrap with spicy chicken strips.",
+   "tags": [
+    "spicy"
+   ]
+  },
+  {
+   "name": "Mexican Sandwich",
+   "cat": "sandwiches-pasta",
+   "group": "Sandwiches",
+   "prices": {
+    "Price": 880
+   },
+   "desc": "Black pepper chicken, mozzarella and garlic sauce.",
+   "tags": []
+  },
+  {
+   "name": "Pizza Stacker",
+   "cat": "sandwiches-pasta",
+   "group": "Sandwiches",
+   "prices": {
+    "Price": 880
+   },
+   "desc": "Crispy chicken and sauce layered in baked bread.",
+   "tags": []
+  },
+  {
+   "name": "Euro Sandwich",
+   "cat": "sandwiches-pasta",
+   "group": "Sandwiches",
+   "prices": {
+    "Price": 880
+   },
+   "desc": "Tikka chicken, mozzarella, garlic sauce and pineapple.",
+   "tags": []
+  },
+  {
+   "name": "Classic Roll Platter",
+   "cat": "sandwiches-pasta",
+   "group": "Platters",
+   "prices": {
+    "Price": 1150
+   },
+   "desc": "4 Behari rolls, 4 Arabic rolls, fries and sauce.",
+   "tags": []
+  },
+  {
+   "name": "Special Roasted Platter",
+   "cat": "sandwiches-pasta",
+   "group": "Platters",
+   "prices": {
+    "Price": 1150
+   },
+   "desc": "4 Behari rolls, 6 wings, fries and sauce.",
+   "tags": []
+  },
+  {
+   "name": "Fettuccine Alfredo Pasta",
+   "cat": "sandwiches-pasta",
+   "group": "Pasta",
+   "prices": {
+    "Price": 1000
+   },
+   "desc": "Creamy white sauce, chicken and cheese.",
+   "tags": []
+  },
+  {
+   "name": "Crunchy Chicken Pasta",
+   "cat": "sandwiches-pasta",
+   "group": "Pasta",
+   "prices": {
+    "Price": 910
+   },
+   "desc": "White sauce macaroni topped with crispy chicken.",
+   "tags": []
+  },
+  {
+   "name": "Fries",
+   "cat": "sides",
+   "group": "Side Orders",
+   "prices": {
+    "Regular": 210,
+    "Large": 340
+   },
+   "desc": "French fries.",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Chicken Nuggets",
+   "cat": "sides",
+   "group": "Side Orders",
+   "prices": {
+    "5 pcs": 430,
+    "With fries & drink": 720
+   },
+   "desc": "Five chicken nuggets.",
+   "tags": []
+  },
+  {
+   "name": "Fried Chicken",
+   "cat": "sides",
+   "group": "Side Orders",
+   "prices": {
+    "1 pc": 290,
+    "3 pcs": 710
+   },
+   "desc": "Crispy fried chicken.",
+   "tags": []
+  },
+  {
+   "name": "Chicken Strips",
+   "cat": "sides",
+   "group": "Side Orders",
+   "prices": {
+    "Price": 390
+   },
+   "desc": "3 strips with a dip.",
+   "tags": []
+  },
+  {
+   "name": "Soft Drink",
+   "cat": "sides",
+   "group": "Drinks",
+   "prices": {
+    "Regular": 95,
+    "1 Litre": 175,
+    "1.5 Litre": 200
+   },
+   "desc": "Pepsi, 7up, Mirinda or Next range.",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Diet Drink",
+   "cat": "sides",
+   "group": "Drinks",
+   "prices": {
+    "Price": 95
+   },
+   "desc": "Regular diet soft drink.",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Juice",
+   "cat": "sides",
+   "group": "Drinks",
+   "prices": {
+    "Price": 60
+   },
+   "desc": "Small juice.",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Water Small",
+   "cat": "sides",
+   "group": "Drinks",
+   "prices": {
+    "Price": 60
+   },
+   "desc": "Small water bottle.",
+   "tags": [
+    "veg"
+   ]
+  },
+  {
+   "name": "Mayo Dip",
+   "cat": "sides",
+   "group": "Dips",
+   "prices": {
+    "Price": 80
+   },
+   "desc": "Extra dip.",
+   "tags": []
+  },
+  {
+   "name": "Chilli Lime",
+   "cat": "sides",
+   "group": "Dips",
+   "prices": {
+    "Price": 80
+   },
+   "desc": "Extra dip.",
+   "tags": []
+  },
+  {
+   "name": "Chipotle",
+   "cat": "sides",
+   "group": "Dips",
+   "prices": {
+    "Price": 80
+   },
+   "desc": "Extra dip.",
+   "tags": []
+  },
+  {
+   "name": "Honey Mustard",
+   "cat": "sides",
+   "group": "Dips",
+   "prices": {
+    "Price": 80
+   },
+   "desc": "Extra dip.",
+   "tags": []
+  },
+  {
+   "name": "Ranch",
+   "cat": "sides",
+   "group": "Dips",
+   "prices": {
+    "Price": 80
+   },
+   "desc": "Extra dip.",
+   "tags": []
+  },
+  {
+   "name": "Santa Fe",
+   "cat": "sides",
+   "group": "Dips",
+   "prices": {
+    "Price": 80
+   },
+   "desc": "Extra dip.",
+   "tags": []
+  }
+ ],
+ "branches": [
+  {
+   "city": "Islamabad",
+   "name": "Bahria Town Civic Center",
+   "area": "Al-Bahrain Complex, Block A, Civic Center",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "DHA Phase 2 / Zaraj",
+   "area": "Gate 3, opposite Giga Mall, GT Road",
+   "open": "11:00",
+   "close": "05:00",
+   "fri": "14:00",
+   "dine": false
+  },
+  {
+   "city": "Islamabad",
+   "name": "E-11 Markaz",
+   "area": "Imperial Plaza, E-11/2",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": false
+  },
+  {
+   "city": "Islamabad",
+   "name": "F-11 Markaz",
+   "area": "Liberty Square, F-11",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "F-7 New",
+   "area": "13-K Bhittai Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "F-7 Old",
+   "area": "6-B Bhittai Road, F-7 Markaz",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "G-13 Markaz",
+   "area": "Khawaja Plaza, G-13/1",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": false
+  },
+  {
+   "city": "Islamabad",
+   "name": "G-15",
+   "area": "GT Road, J&K Housing Society",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": false
+  },
+  {
+   "city": "Islamabad",
+   "name": "Ghauri Town",
+   "area": "Street 8b, Main Double Road, Phase 5",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "Golra More",
+   "area": "Riphah University Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "Gulberg Greens",
+   "area": "Luxus Mall, Block B",
+   "open": "10:00",
+   "close": "04:00",
+   "fri": "14:00",
+   "dine": false
+  },
+  {
+   "city": "Islamabad",
+   "name": "I-8 Markaz",
+   "area": "Pakland Plaza",
+   "open": "10:00",
+   "close": "04:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "PWD",
+   "area": "342-G, Main PWD Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "Tramri",
+   "area": "Near Tramri Chowk, Tarlai Kalan",
+   "open": "11:00",
+   "close": "04:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Islamabad",
+   "name": "F-10 Markaz",
+   "area": "Plot 2-D, Sector F-10",
+   "open": "00:00",
+   "close": "24:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Rawalpindi",
+   "name": "Adyala",
+   "area": "Syed Fazal Plaza, Adyala Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Rawalpindi",
+   "name": "Bahria Town Phase 7",
+   "area": "Food Street, Spring North",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Rawalpindi",
+   "name": "Chandni Chowk",
+   "area": "Commercial Market Road, Satellite Town",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": false
+  },
+  {
+   "city": "Rawalpindi",
+   "name": "Kalma Chowk",
+   "area": "Main Dhamial Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Rawalpindi",
+   "name": "Saddar",
+   "area": "Adamjee Road, near GTS Adda",
+   "open": "11:00",
+   "close": "04:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Rawalpindi",
+   "name": "Scheme 3",
+   "area": "Civic Commercial Area, Chaklala Scheme III",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Rawalpindi",
+   "name": "Commercial Market",
+   "area": "4th Road, D Block, Satellite Town",
+   "open": "00:00",
+   "close": "24:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Allama Iqbal Town",
+   "area": "Main Boulevard, Huma Block",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Avenue Mall",
+   "area": "Mall of Defence",
+   "open": "11:00",
+   "close": "05:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Bahria Town",
+   "area": "Facing Clock Chowk",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "DHA Phase 4",
+   "area": "223 FF Sector",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Faisal Town",
+   "area": "Ghaus-e-Azam Road, Block C",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": false
+  },
+  {
+   "city": "Lahore",
+   "name": "G3 Johar Town",
+   "area": "446 Plaza, G3 Block",
+   "open": "11:00",
+   "close": "05:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Gulberg",
+   "area": "126 E-1, Gulberg III",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Gulshan-e-Ravi",
+   "area": "416 Main Boulevard, C Block",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "J3 Johar Town",
+   "area": "J3, Johar Town",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Jail Road",
+   "area": "Opposite Kinnaird College, Shadman",
+   "open": "11:00",
+   "close": "05:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Jallo",
+   "area": "Canal Forts Housing Society",
+   "open": "11:00",
+   "close": "05:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Nespak",
+   "area": "1-A Canal Bank Road",
+   "open": "11:00",
+   "close": "05:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Pine Avenue",
+   "area": "Valencia",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Shadbagh",
+   "area": "23 Shadbagh Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Shahdrah",
+   "area": "25 Number Stop, Sheikhupura Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Township",
+   "area": "College Road, Civic Center",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "UET",
+   "area": "GT Road, Baghbanpura",
+   "open": "11:00",
+   "close": "05:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Lahore",
+   "name": "Dolmen Mall",
+   "area": "Sector A, DHA Phase 6",
+   "open": "12:00",
+   "close": "23:00",
+   "fri": "15:00",
+   "special": {
+    "5": "24:00",
+    "6": "24:00"
+   },
+   "dine": true
+  },
+  {
+   "city": "Peshawar",
+   "name": "Gulbahar",
+   "area": "Gulbahar",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Peshawar",
+   "name": "HBK Arena",
+   "area": "HBK Hyper Market, Ring Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Peshawar",
+   "name": "University Road",
+   "area": "Tehkal",
+   "open": "11:00",
+   "close": "04:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Kala Shah Kaku",
+   "name": "Kala Shah Kaku",
+   "area": "KSK Bus Stop, GT Road",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Kasur",
+   "name": "Kasur",
+   "area": "Kot Mir Baz Khan",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Mardan",
+   "name": "Mardan",
+   "area": "Mardan",
+   "open": "11:00",
+   "close": "02:00",
+   "fri": "14:00",
+   "dine": true
+  },
+  {
+   "city": "Mian Channu",
+   "name": "Mian Channu",
+   "area": "Amin Trade Center, Multan Road",
+   "open": "10:00",
+   "close": "02:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Okara",
+   "name": "Okara",
+   "area": "Tehsil Road, opposite Saraa petrol pump",
+   "open": "10:00",
+   "close": "02:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Pattoki",
+   "name": "Pattoki",
+   "area": "Shahrah-e-Quaid-e-Azam Road",
+   "open": "10:00",
+   "close": "02:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Sahiwal",
+   "name": "Palm View",
+   "area": "Palm View Market, Madhali Road",
+   "open": "10:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": false
+  },
+  {
+   "city": "Sahiwal",
+   "name": "Sahiwal Main",
+   "area": "Gujjar Ahata Chowk, Shami Road",
+   "open": "10:00",
+   "close": "03:00",
+   "fri": null,
+   "dine": true
+  },
+  {
+   "city": "Wah Cantt",
+   "name": "Wah Cantt",
+   "area": "GT Road, near Sadat PSO pump",
+   "open": "11:00",
+   "close": "03:00",
+   "fri": "14:00",
+   "dine": true
+  }
+ ]
+}
